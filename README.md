@@ -85,11 +85,12 @@ upload box and confirm rows land correctly in all three tabs:
 
 | Case | Description | Status |
 |------|-------------|--------|
-| 1 | Invoice PDFs | ⬜ add your result |
-| 2 | Invoice PDF + Images | ⬜ add your result |
-| 3 | Single Excel file | ⬜ add your result |
-| 4 | Multiple Excel files | ⬜ add your result |
-| 5 | Mixed file types together | ⬜ add your result |
+| 1 | Invoice PDFs | ✅ |
+| 2 | Invoice PDF + Images | ✅ |
+| 3 | Single Excel file | ✅ |
+| 4 | Multiple Excel files | ✅ |
+| 5 | Mixed file types together | ✅ |
+
 
 > Replace the checkboxes above with ✅ / notes and attach screenshots or a short screen
 > recording per the submission instructions once you've run the real dataset.
@@ -97,7 +98,7 @@ upload box and confirm rows land correctly in all three tabs:
 ## 6. Deployment
 
 1. Push this repo to a public GitHub repository.
-2. Deploy on Vercel (`vercel --prod`) — this automatically picks up `api/extract.js` as a
+2. Deploy on Vercel (`vercel --prod`) - this automatically picks up `api/extract.js` as a
    serverless function.
 3. Add `GEMINI_API_KEY` under Vercel → Project → Settings → Environment Variables.
 4. Submit the deployed URL + repo link via the assignment form.
@@ -106,5 +107,5 @@ upload box and confirm rows land correctly in all three tabs:
 
 - Gemini extraction quality depends on scan/photo clarity; very low-quality images may need
   manual correction via the inline-editable cells.
-- The browser-SDK fallback path exposes the API key client-side — only use it for local testing.
+- The browser-SDK fallback path exposes the API key client-side - only use it for local testing.
 - Currency formatting assumes INR (₹); adjust `utils/helpers.js#formatCurrency` if needed.
